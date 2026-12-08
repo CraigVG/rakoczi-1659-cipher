@@ -427,43 +427,5 @@
       "status": "read",
       "n": 3
     }
-  },
-  "changes_from_frozen_key": [
-    {
-      "code": "526",
-      "frozen": "Ch",
-      "final": "ch, doubtful",
-      "why": "one occurrence; the value is taken from the name alone. Kept as a proposal, marked [?Ch] in the reading."
-    },
-    {
-      "code": "49",
-      "frozen": "m",
-      "final": "m, doubtful",
-      "why": "one occurrence (dicta-49 viam); scan confirms the group is 49, not 48 or 79 (both m). Value from context alone."
-    },
-    {
-      "code": "92 20 50",
-      "frozen": "u i h",
-      "final": "u i h, doubtful",
-      "why": "one occurrence each, all in the same name; the scan confirms the groups; values from the name alone."
-    },
-    {
-      "code": "111",
-      "frozen": "[Cosaci?]",
-      "final": "open, proposal Cosaci",
-      "why": "one occurrence; no second letter in this cipher was found to test it."
-    },
-    {
-      "code": "109",
-      "frozen": "[Moschis?]",
-      "final": "open, proposal Moschis",
-      "why": "one occurrence; weakest of the three proposals (see ROUNDS.md round 4)."
-    },
-    {
-      "code": "106",
-      "frozen": "[Poloni?]",
-      "final": "open, proposal Poloni",
-      "why": "one occurrence; no second letter in this cipher was found to test it."
-    }
-  ]
+  }
 }
