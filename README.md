@@ -4,6 +4,8 @@ Rákóczi reports a defeat of Potocki’s Polish army and asks the Swedish king 
 
 **Read in part.** The reconstructed key reads 62 of 73 cipher words (84.9%) without an editorial repair or a conjectural value. The [English translation](translation_en.md) and [Latin reading](reading_la.md) distinguish the letter’s clear text, enciphered words and supplied letters. The [transcription](transcription.txt) follows the manuscript line by line. The [decryption](decryption.txt) shows what the [key](key_final.json) gives before any correction.
 
+**Archived:** [doi:10.5281/zenodo.24960943](https://doi.org/10.5281/zenodo.24960943) (version 1.0.0; all versions: [doi:10.5281/zenodo.24960942](https://doi.org/10.5281/zenodo.24960942)).
+
 ## Historical setting
 
 Rákóczi wrote during his siege of Sibiu, where his rival Ákos Barcsay held the town. In clear Latin he asks for at least six thousand troops. In cipher he describes a change of Cossack leadership. The surviving letters fit the replacement of Vyhovsky by the son of Khmelnytsky. Rákóczi says his envoy is waiting for a safer road. Three code words occur only once. The proposed identifications of the Cossacks (111), Muscovites (109) and Poles (106) depend on context. The opening of Khmelnytsky’s name (526) also remains open.
