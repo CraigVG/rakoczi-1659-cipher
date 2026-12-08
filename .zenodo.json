@@ -1,0 +1,21 @@
+{
+  "title": "George II Rákóczi to Charles X Gustav, 30 December 1659: a partial decipherment",
+  "version": "1.0.0",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Vander Galien, Craig",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0002-7714-2210"
+    }
+  ],
+  "keywords": [
+    "historical cryptography",
+    "Transylvania",
+    "Sweden",
+    "homophonic cipher",
+    "Rákóczi"
+  ],
+  "license": "cc-by-4.0",
+  "description": "An edition of the cipher paragraph sent from the camp before Sibiu, with the reconstructed key, manuscript transcription, Latin reading and English translation."
+}
